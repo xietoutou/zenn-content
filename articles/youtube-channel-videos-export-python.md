@@ -201,3 +201,4 @@ print(df.iloc[::-1].groupby("publishedTimeText", sort=False).size().head(25))
 - **`channelIsVerified` はテストした全動画で空でした。**
 
 不具合や「この項目も欲しい」といった要望は、[Actor のページ](https://apify.com/pipiagent/youtube-channel-videos-scraper) の Issues タブからどうぞ。
+
