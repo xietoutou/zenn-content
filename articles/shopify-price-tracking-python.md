@@ -177,3 +177,4 @@ print(f"売り切れ {len(sold_out)} 件、再入荷 {len(restocked)} 件、"
 仕入れ値の相場も知りたいときは、卸売価格・数量別の価格帯・最小発注数を取得できる [Alibaba Search Scraper](https://apify.com/pipiagent/alibaba-search-scraper) や、似た商品の小売価格を販売数・評価付きで取得できる [AliExpress Search Scraper](https://apify.com/pipiagent/aliexpress-search-scraper) も使えます。
 
 不具合や「この項目も欲しい」といった要望は、[Actor のページ](https://apify.com/pipiagent/shopify-products-scraper) の Issues タブからどうぞ。
+
