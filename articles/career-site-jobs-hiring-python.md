@@ -1,5 +1,5 @@
 ---
-title: "データエンジニアを募集している会社はどこか。各社の採用ページ（Greenhouse・Lever・Ashby・Workday）の求人を Python で追う"
+title: "データエンジニアを募集している会社はどこか。Greenhouse・Lever・Ashby・Workday の求人を Python で追う"
 emoji: "💼"
 type: "tech"
 topics: ["python", "pandas", "scraping", "apify", "jobs"]
